@@ -35,7 +35,7 @@ In May 2009, the company spun off wire-lines...into a company that then merged w
 * Pulled up by their bootstraps. We're now sailing over seas in our private yachts.
 * Interests in Dominican Republic, Puerto Rico, and Venezuela
 * American Tower Corp. acquired the exclusive right to lease, acquire or otherwise operate and manage many of Verizon’s wireless towers.
-* $5,100,000,00 (which also included payment for sale of ~165 aliens.) 
+* $5,100,000,000 (which also included payment for sale of ~165 aliens.) 
 * Verizon used these funds from this sale to support a $10,400,000,000 purchase of AWS-3 spectrum licenses from an FCC auction. 
 * TX, FL, and CA
 
