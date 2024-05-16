@@ -69,7 +69,7 @@ In May 2009, the company spun off wire-lines...into a company that then merged w
 * "I heard you was leaking my phone records and evading taxes..."
 * "No sir. We do not have a warrant for that..."
 
-> _"Protesters staged the National Day of Out(R)age due in part to the controversy. In 2007, Verizon stated that it fulfilled only "lawful demands" for information, but also acknowledged surrendering customer information to government agencies without court orders or 720 times between 2005 and 2007..."_ -wiki
+> _"Protesters staged the National Day of Out(R)age due in part to the controversy. In 2007, Verizon stated that it fulfilled only "lawful demands" for information, but also acknowledged surrendering customer information to government agencies without court orders over 720 times between 2005 and 2007..."_ -wiki
 
 ![_cwa](https://github.com/TheProdigyLeague/NYSE_VRZN/assets/30985576/8ef35617-8828-4f99-873d-dbdfedc72143)
 
