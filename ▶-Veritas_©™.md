@@ -52,7 +52,7 @@ WELCOME TO WIRELESS COMMUNICATIONS. BROUGHT TO YOU BY VERITAS HORIZONS INC.
 #### Washington
 
 > On January 14, 2014, Washington struck down the FCC's Net Neutrality rules after Verizon filed suit against them in January 2010.
-> In June 2016, in a 184-page ruling, Washington upheld, by a 2–1 vote, the FCC's net neutrality rules and the FCC's determination that broadband access is a rather than a luxury. AT&T and the telecom industry said they would seek to appeal the decision...
+> In June 2016, in a 184-page ruling, Washington upheld, by a 2–1 vote, the FCC's net neutrality rules and the FCC's determination that broadband access is a privilege rather than a luxury. AT&T and the telecom industry said they would seek to appeal the decision...
 
 #### WSJ: "NYSE: VRZN Overcharging continues!"
 * thousands of letters sent 
