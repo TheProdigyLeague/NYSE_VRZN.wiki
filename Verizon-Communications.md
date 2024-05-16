@@ -1,4 +1,4 @@
-# Bell Atlantic Crop. & US Department of Justice
+# Bell Atlantic Corp. & US Department of Justice
 40 years ago NYSE: VRZN was founded. A Lawsuit filed with AT&T to breakup Bell System. Thus, Bell Atlantic Corp. was born. ("Baby Bell") With multiple operating companies involved in roster.
 ## 1996
 CEO Raymond W. Smith merged NYNEX and was consolidated into Bell Atlantic by '97
