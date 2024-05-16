@@ -118,7 +118,7 @@ WELCOME TO WIRELESS COMMUNICATIONS. BROUGHT TO YOU BY VERITAS HORIZONS INC.
 * WideOpenWest - assets worth $225,000,000
 * Lawsuit filed in violation of cable franchise agreement terms which required Provider to pass Fiber-Optic test to network for all households. Verizon disputed: 
 
-> _"Landlords do not gran permission to install equipment on their properties. It was to our understanding that the NYC government that the fiber network would allow the same routes as the copper lines do...and does not necessarily mean I would have to pass the lines in front of every property..."_
+> _"Landlords do not grant permission to install equipment on their properties. It was to our understanding that the NYC government that the fiber network would allow the same routes as the copper lines do...and does not necessarily mean I would have to pass the lines in front of every property..."_
 
 #### Verizon Connect 2018
 
